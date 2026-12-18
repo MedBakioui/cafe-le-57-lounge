@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café le 57 Lounge — Boulevard Moulay Ismail, Casablanca</title>
+  <meta
+    name="description"
+    content="Café le 57 Lounge à Casablanca (Boulevard Moulay Ismail). Petits-déjeuners, cafés, brunchs, snacking, plats à emporter et espace lounge & chicha dans un cadre spacieux, ouvert tous les jours de 06h30 à 23h00."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/logo-57.png" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Café le 57 Lounge — Accueil">
+        <span class="brand-logo" aria-hidden="true">
+          <img src="assets/logo-57.png" alt="" width="44" height="44" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Café le 57</span>
+          <span class="brand-sub">Lounge · Casablanca</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#esprit">L'Esprit</a></li>
+          <li><a href="#carte">La Carte</a></li>
+          <li><a href="#lounge">Espace Lounge</a></li>
+          <li><a href="#infos">Accès &amp; Infos</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-reservation>
+          Réserver
+        </button>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Ouvrir le menu de navigation"
+        >
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="#esprit" data-close-mobile>L'Esprit</a></li>
+          <li><a href="#carte" data-close-mobile>La Carte</a></li>
+          <li><a href="#lounge" data-close-mobile>Espace Lounge</a></li>
+          <li><a href="#infos" data-close-mobile>Accès &amp; Infos</a></li>
+        </ul>
+        <div class="mobile-nav-cta">
+          <button type="button" class="btn btn-primary btn-full" data-open-reservation data-close-mobile>
+            Réserver une table
+          </button>
+          <a href="tel:+212631463236" class="btn btn-outline btn-full">
+            Appeler : +212 6 31 46 32 36
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img
+          src="assets/hero-lounge.jpg"
+          alt="Intérieur spacieux et chaleureux du Café le 57 Lounge à Casablanca avec banquettes velours et luminaires ambrés"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Boulevard Moulay Ismail · Casablanca</p>
+        <h1 id="hero-title" class="hero-title">
+          Du premier café du matin<br />
+          <em>aux soirées lounge.</em>
+        </h1>
+        <p class="hero-lead">
+          Un cadre spacieux, une ambiance détendue et une carte gourmande à prix accessibles :
+          petits-déjeuners, brunchs, cuisine rapide sur place ou à emporter, et espace chicha au cœur de Casablanca.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#carte" class="btn btn-primary">Découvrir la carte</a>
+          <button type="button" class="btn btn-outline" data-open-reservation>
+            Réserver une table
+          </button>
+        </div>
+
+        <dl class="hero-facts" aria-label="Informations clés">
+          <div class="hero-fact">
+            <dt>Horaires</dt>
+            <dd>Tous les jours · 06h30 – 23h00</dd>
+          </div>
+          <div class="hero-fact">
+            <dt>Adresse</dt>
+            <dd>51, Bd Moulay Ismail, Casablanca</dd>
+          </div>
+          <div class="hero-fact">
+            <dt>Accès</dt>
+            <dd>Tramway Bahmad &amp; Bus 18, 33, 82</dd>
+          </div>
+          <div class="hero-fact">
+            <dt>Téléphone</dt>
+            <dd><a href="tel:+212631463236">+212 6 31 46 32 36</a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- L'Esprit / 3 Moments -->
+    <section class="section section-dark" id="esprit" aria-labelledby="esprit-title">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <p class="eyebrow">L'Esprit du 57</p>
+            <h2 id="esprit-title" class="section-title">Trois rythmes, une seule adresse</h2>
+          </div>
+          <p class="section-intro">
+            Que vous passiez pour un espresso rapide avant le travail, un déjeuner convivial entre collègues
+            ou une soirée détendue entre amis, le 57 s'adapte à chaque moment de la journée.
+          </p>
+        </div>
+
+        <div class="moments-grid">
+          <article class="moment-card">
+            <div class="moment-media">
+              <img
+                src="assets/breakfast-coffee.jpg"
+                alt="Petit-déjeuner marocain et continental avec café espresso, thé à la menthe, msemen, croissants et jus d'orange frais"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <span class="moment-time">06h30 – 11h30</span>
+            </div>
+            <div class="moment-body">
+              <h3>Matins &amp; Petits-Déjeuners</h3>
+              <p>
+                Dès 6h30, profitez de nos formules Beldi et Continentales, viennoiseries dorées,
+                jus frais pressés et cafés fraîchement extraits.
+              </p>
+            </div>
+          </article>
+
+          <article class="moment-card">
+            <div class="moment-media">
+              <img
+                src="assets/kitchen-plates.jpg"
+                alt="Assiettes gourmandes du midi : pizza artisanale, tacos grillés, salade fraîche et boissons fraîches"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <span class="moment-time">12h00 – 18h00</span>
+            </div>
+            <div class="moment-body">
+              <h3>Déjeuner, Snacking &amp; Take-Out</h3>
+              <p>
+                Salades fraîches, pizzas, tacos généreux, sandwichs et plats du jour.
+                Servis à table ou préparés rapidement à emporter.
+              </p>
+            </div>
+          </article>
+
+          <article class="moment-card">
+            <div class="moment-media">
+              <img
+                src="assets/evening-lounge.jpg"
+                alt="Ambiance lounge en soirée avec lumière tamisée, chicha moderne et mocktails glacés"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <span class="moment-time">18h00 – 23h00</span>
+            </div>
+            <div class="moment-body">
+              <h3>Soirées Lounge &amp; Chicha</h3>
+              <p>
+                Lumière tamisée, assises confortables, mocktails rafraîchissants et sélection de chichas
+                pour prolonger la soirée en toute décontraction.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <ul class="highlights-strip" aria-label="Nos atouts">
+          <li>
+            <strong>Cadre spacieux</strong>
+            <span>Confortable en solo, en duo ou en groupe</span>
+          </li>
+          <li>
+            <strong>Prix abordables</strong>
+            <span>Qualité et générosité au juste prix</span>
+          </li>
+          <li>
+            <strong>Sur place &amp; À emporter</strong>
+            <span>Service rapide toute la journée</span>
+          </li>
+          <li>
+            <strong>Accueil chaleureux</strong>
+            <span>Adresse conviviale sur le Bd Moulay Ismail</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- La Carte (Warm Cream Editorial Surface) -->
+    <section class="section section-light" id="carte" aria-labelledby="carte-title">
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <p class="eyebrow eyebrow-dark">La Carte</p>
+            <h2 id="carte-title" class="section-title">Nos propositions du jour</h2>
+          </div>
+          <p class="section-intro">
+            Une carte variée pensée pour toutes les envies : du petit-déjeuner matinal aux en-cas gourmands,
+            jusqu'aux boissons et chichas du soir.
+          </p>
+        </div>
+
+        <!-- Menu Controls: Tabs + Search -->
+        <div class="menu-controls">
+          <div class="menu-tabs" role="tablist" aria-label="Catégories de la carte">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-category="all">
+              Tout voir
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="petit-dejeuner">
+              Petits-Déjeuners &amp; Brunch
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="boissons">
+              Cafés &amp; Boissons
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="snacking">
+              Snacking &amp; Plats
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="lounge">
+              Lounge &amp; Chicha
+            </button>
+          </div>
+
+          <div class="menu-search">
+            <label for="menu-search-input" class="sr-only">Rechercher dans la carte</label>
+            <input
+              type="search"
+              id="menu-search-input"
+              placeholder="Rechercher un plat, café, jus..."
+              autocomplete="off"
+            />
+          </div>
+        </div>
+
+        <!-- Dynamic Menu Grid -->
+        <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+        <!-- Empty Search State -->
+        <div class="menu-empty" id="menu-empty" hidden role="status">
+          <p>Aucun article ne correspond à votre recherche.</p>
+          <button type="button" class="btn btn-dark btn-sm" id="reset-menu-filter">
+            Afficher toute la carte
+          </button>
+        </div>
+
+        <p class="menu-footnote">
+          * Les tarifs affichés sont donnés à titre indicatif en Dirhams (MAD). La carte complète et les suggestions du jour sont disponibles directement sur place.
+        </p>
+      </div>
+    </section>
+
+    <!-- Espace Lounge Feature Band -->
+    <section class="section section-lounge" id="lounge" aria-labelledby="lounge-title">
+      <div class="container lounge-grid">
+        <div class="lounge-content">
+          <p class="eyebrow">Espace Lounge &amp; Chicha</p>
+          <h2 id="lounge-title" class="section-title">
+            Prenez le temps de décompresser
+          </h2>
+          <p class="lounge-text">
+            En fin de journée, Café le 57 Lounge révèle son atmosphère la plus feutrée.
+            Installez-vous dans nos banquettes spacieuses autour d'un thé à la menthe,
+            d'un mocktail glacé ou d'une chicha préparée avec soin.
+          </p>
+
+          <ul class="lounge-features">
+            <li>
+              <span class="feature-marker" aria-hidden="true">01</span>
+              <div>
+                <h3>Ambiance décontractée</h3>
+                <p>Éclairage chaleureux, espace aéré et musique d'ambiance pour discuter sans contrainte.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-marker" aria-hidden="true">02</span>
+              <div>
+                <h3>Sélection de parfums &amp; mix</h3>
+                <p>Classiques incontournables (Menthe, Pomme, Raisin) et mélanges fruités préparés à la demande.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-marker" aria-hidden="true">03</span>
+              <div>
+                <h3>Idéal entre amis ou collègues</h3>
+                <p>Tables modulables pour les groupes, service attentif jusqu'à 23h00 tous les soirs.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="lounge-actions">
+            <button type="button" class="btn btn-primary" data-open-reservation>
+              Réserver un espace lounge
+            </button>
+            <a
+              href="https://wa.me/212631463236?text=Bonjour%20Caf%C3%A9%20le%2057%20Lounge%2C%20je%20souhaite%20r%C3%A9server%20une%20table."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              Réserver via WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="lounge-visual">
+          <img
+            src="assets/evening-lounge.jpg"
+            alt="Espace lounge du Café le 57 en soirée avec lumière tamisée et boissons signature"
+            loading="lazy"
+            width="800"
+            height="600"
+          />
+          <div class="lounge-badge">
+            <span class="lounge-badge-label">Ouvert 7j/7</span>
+            <strong>Jusqu'à 23h00</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infos Pratiques & Accès -->
+    <section class="section section-dark" id="infos" aria-labelledby="infos-title">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Infos Pratiques</p>
+          <h2 id="infos-title" class="section-title">Nous trouver à Casablanca</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Adresse</dt>
+                <dd>
+                  N° 51, Boulevard Moulay Ismail<br />
+                  Casablanca, Maroc
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt>Horaires d'ouverture</dt>
+                <dd>
+                  Lundi – Dimanche : <strong>06h30 – 23h00</strong>
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt>Téléphone</dt>
+                <dd>
+                  <a href="tel:+212631463236" class="text-link">+212 6 31 46 32 36</a>
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt>Transports à proximité</dt>
+                <dd>
+                  Station Tramway <strong>Bahmad</strong><br />
+                  Lignes de bus 18, 33, 82 et 139
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt>Services</dt>
+                <dd>Sur place · À emporter (Take-Out) · Espace Lounge &amp; Chicha</dd>
+              </div>
+            </dl>
+
+            <div class="contact-actions">
+              <a href="tel:+212631463236" class="btn btn-primary">Appeler le 57</a>
+              <a
+                href="https://wa.me/212631463236?text=Bonjour%20Caf%C3%A9%20le%2057%20Lounge%2C%20j%27ai%20une%20question."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+              >
+                WhatsApp
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Caf%C3%A9+le+57+lounge+Boulevard+Moulay+Ismail+Casablanca"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost"
+              >
+                Itinéraire Google Maps ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              title="Localisation du Café le 57 Lounge sur Boulevard Moulay Ismail à Casablanca"
+              src="https://www.google.com/maps?q=Boulevard%20Moulay%20Ismail%2051%20Casablanca%20Morocco&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo" aria-hidden="true">
+          <img src="assets/logo-57.png" alt="" width="44" height="44" />
+        </span>
+        <div>
+          <p class="footer-title">Café le 57 Lounge</p>
+          <p class="footer-meta">51, Boulevard Moulay Ismail · Casablanca · 06h30 – 23h00</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Liens de pied de page">
+        <a href="#esprit">L'Esprit</a>
+        <a href="#carte">La Carte</a>
+        <a href="#lounge">Espace Lounge</a>
+        <a href="#infos">Accès</a>
+      </nav>
+
+      <p class="footer-copy">© <span id="current-year">2026</span> Café le 57 Lounge. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Reservation Modal -->
+  <dialog class="modal" id="reservation-modal" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">Réservation</p>
+          <h2 id="modal-title" class="modal-title">Réserver une table au 57</h2>
+        </div>
+        <button type="button" class="modal-close" id="close-modal" aria-label="Fermer la fenêtre de réservation">
+          ×
+        </button>
+      </div>
+
+      <form id="reservation-form" novalidate>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="res-name">Nom complet *</label>
+            <input type="text" id="res-name" name="name" required placeholder="Ex : Youssef Benali" autocomplete="name" />
+          </div>
+
+          <div class="form-field">
+            <label for="res-phone">Téléphone *</label>
+            <input type="tel" id="res-phone" name="phone" required placeholder="+212 6 XX XX XX XX" autocomplete="tel" />
+          </div>
+
+          <div class="form-field">
+            <label for="res-date">Date *</label>
+            <input type="date" id="res-date" name="date" required />
+          </div>
+
+          <div class="form-field">
+            <label for="res-time">Heure (06h30 – 22h30) *</label>
+            <input type="time" id="res-time" name="time" min="06:30" max="22:30" value="19:00" required />
+          </div>
+
+          <div class="form-field">
+            <label for="res-guests">Nombre de personnes</label>
+            <select id="res-guests" name="guests">
+              <option value="1">1 personne</option>
+              <option value="2" selected>2 personnes</option>
+              <option value="3">3 personnes</option>
+              <option value="4">4 personnes</option>
+              <option value="5-6">5 à 6 personnes</option>
+              <option value="7+">7 personnes et plus</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="res-space">Espace souhaité</label>
+            <select id="res-space" name="space">
+              <option value="Espace Café">Espace Café</option>
+              <option value="Espace Lounge & Chicha" selected>Espace Lounge &amp; Chicha</option>
+              <option value="Petit-Déjeuner / Brunch">Petit-Déjeuner / Brunch</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="res-note">Précision (optionnel)</label>
+          <textarea id="res-note" name="note" rows="2" placeholder="Anniversaire, table calme, parfum chicha..."></textarea>
+        </div>
+
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary btn-full">
+            Confirmer via WhatsApp
+          </button>
+        </div>
+      </form>
+
+      <div class="reservation-success" id="reservation-success" hidden>
+        <h3>Demande prête à être envoyée</h3>
+        <p id="reservation-summary"></p>
+        <div class="modal-actions">
+          <a id="whatsapp-confirm-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+            Ouvrir WhatsApp pour confirmer
+          </a>
+          <button type="button" class="btn btn-outline btn-full" id="new-reservation-btn">
+            Modifier la demande
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
