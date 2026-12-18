@@ -107,26 +107,26 @@ const MENU_ITEMS = [
     tag: 'Déjeuner & Dîner',
   },
 
-  // Lounge & Chicha
+  // Espace Lounge
   {
-    name: 'Chicha Classique',
+    name: 'Assiette Gourmande à Partager',
     category: 'lounge',
-    price: '60 MAD',
-    description: 'Préparation soignée au charbon naturel : Menthe fraîche, Double Pomme, Raisin-Menthe ou Citron.',
+    price: '65 MAD',
+    description: 'Assortiment de bouchées chaudes, dips maison et accompagnements croustillants pour la soirée.',
     tag: 'Espace Lounge',
   },
   {
-    name: 'Chicha Mix Signature',
+    name: 'Duo Mocktails Signature',
     category: 'lounge',
-    price: '80 MAD',
-    description: 'Mélanges fruités et rafraîchissants (Love 66, Hawaii, Lady Killer ou mix personnalisé).',
+    price: '58 MAD',
+    description: 'Deux créations glacées au choix : Mojito vierge menthe-citron vert, Fruits rouges ou Mangue-Passion.',
     tag: 'Soirée',
   },
   {
-    name: 'Pack Lounge Duo',
+    name: 'Formule Lounge Duo',
     category: 'lounge',
-    price: '120 MAD',
-    description: '1 Chicha au choix accompagnée de 2 boissons chaudes ou 2 mocktails glacés.',
+    price: '85 MAD',
+    description: '2 boissons chaudes ou mocktails glacés accompagnés de 2 desserts maison au choix.',
     tag: 'Bon plan',
   },
 ];
@@ -312,7 +312,7 @@ reservationForm?.addEventListener('submit', (e) => {
   const date = String(formData.get('date') || '').trim();
   const time = String(formData.get('time') || '').trim();
   const guests = String(formData.get('guests') || '2');
-  const space = String(formData.get('space') || 'Espace Lounge & Chicha');
+  const space = String(formData.get('space') || 'Espace Lounge');
   const note = String(formData.get('note') || '').trim();
 
   if (!name || !phone || !date || !time) {

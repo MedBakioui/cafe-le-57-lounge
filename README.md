@@ -3,9 +3,9 @@
 Site vitrine moderne et responsive pour **Café le 57 Lounge** (51, Boulevard Moulay Ismail, Casablanca).
 
 ## Fonctionnalités
-- **Présentation** des trois moments de la journée : Petits-Déjeuners & Brunch, Déjeuner / Snacking & Take-Out, Soirées Lounge & Chicha.
+- **Présentation** des trois moments de la journée : Petits-Déjeuners & Brunch, Déjeuner / Snacking & Take-Out, Soirées Lounge.
 - **Carte interactive** avec filtrage par catégorie et recherche instantanée.
-- **Espace Lounge & Chicha** dédié.
+- **Espace Lounge** dédié.
 - **Infos pratiques & localisation** avec carte Google Maps intégrée, accès Tramway Bahmad & lignes de bus.
 - **Réservation de table** via modale avec génération automatique d'un message WhatsApp.
 
