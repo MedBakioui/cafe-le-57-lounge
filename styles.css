@@ -332,6 +332,22 @@ textarea {
   gap: var(--space-3);
 }
 
+.social-icon-link {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.social-icon-link:hover {
+  border-color: var(--accent-brass);
+  color: var(--accent-brass);
+}
+
 .menu-toggle {
   display: inline-flex;
   flex-direction: column;
